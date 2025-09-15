@@ -31,7 +31,7 @@ function AppContent() {
 
   return (
     <View style={{flex:1}}>
-      <RootStackNavigator />
+      {/* <RootStackNavigator /> */}
     </View>
   );
 }

@@ -11,6 +11,9 @@ import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
+import { Onboarding } from './src/Screen/Onboarding';
+import { NavigationContainer } from '@react-navigation/native';
+import { RootStackNavigator } from './src/Navigators/RootStackNavigator';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -27,11 +30,8 @@ function AppContent() {
   const safeAreaInsets = useSafeAreaInsets();
 
   return (
-    <View style={styles.container}>
-      <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-      />
+    <View style={{flex:1}}>
+      <RootStackNavigator />
     </View>
   );
 }

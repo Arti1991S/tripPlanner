@@ -17,6 +17,7 @@ import { RootStackNavigator } from './src/Navigators/RootStackNavigator';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
+  // Hello
 
   return (
     <SafeAreaProvider>
